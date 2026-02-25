@@ -1,0 +1,11 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mon Site Gratuit</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+    <h1>Bienvenue sur mon site</h1>
+    <p>Ceci est mon premier site gratuit créé avec GitHub 🎉</p>
+</body>
+</html>
